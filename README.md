@@ -6,7 +6,7 @@ pipeline {
         stage('Clone Code') {
             steps {
                 git branch: 'main',
-                url: ''
+                url: 'https://github.com/shankarsimbu460-crypto/basic-web-app.git'
             }
         }
 
